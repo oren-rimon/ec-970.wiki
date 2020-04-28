@@ -2,3 +2,5 @@
 
 [Local Area Transportation Characteristics for Households Data](https://www.bts.gov/latch/latch-data)
 - [Data description](https://www.bts.gov/latch-2017-methodology-appendix-d)
+
+covid 19 by county[link](https://usafacts.org/visualizations/coronavirus-covid-19-spread-map/)
